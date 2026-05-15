@@ -1,0 +1,12 @@
+.kwera{
+    background-color: chartreuse;
+}
+.victor{
+    background-color: brown ;
+    display:flex;
+    justify-content: space-around ;
+    padding:10px;
+}
+.kakwanzi{
+    text-align: center;
+}   
